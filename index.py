@@ -9,8 +9,8 @@
 # with open('index.html' , 'x') as file:
 #     print('file created')
 
-with open('indexx.html' , 'x') as file:
-    print('file created')
+# with open('indexx.html' , 'x') as file:
+#     print('file created')
 
 # write ..
 # with open('index.txt' , 'w') as file :
