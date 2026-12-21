@@ -52,7 +52,7 @@
 #  with open('indexx.txt', 'w') as file :
 # #     file.write(update_data)
 
-delete file 
+# delete file 
 import os 
 os.remove('indexx.html')
 
